@@ -23,7 +23,7 @@ pub fn eat(first: &Path, second: &Path) -> Result<Vec<String>, String> {
     let kind = extension(&first);
     if !EXTENSIONS.contains(&kind.as_str()) {
         return Err(format!(
-            "不支援這種檔案，可以吃的有：{}",
+            "不支援這種檔案，支援的有：{}",
             EXTENSIONS.join("、")
         ));
     }

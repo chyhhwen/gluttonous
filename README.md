@@ -5,8 +5,8 @@
 ## 使用
 
 1. 開啟 `gluttonous.exe`
-2. 把檔案拖進視窗：先放怪獸（第一個檔案），再放食物（第二個檔案）；放反了按「對調」
-3. 按「開吃！」
+2. 把檔案拖進視窗：先放第一個，再放第二個；放反了按「對調」
+3. 按「合併」
 
 第一個檔案會直接被改寫，第二個檔案移到資源回收筒。失敗時兩個檔案都不變。
 
@@ -42,3 +42,7 @@ cargo build --release
 
 產出在 `target/release/gluttonous.exe`。推到 GitHub 的 `main` 後也會自動建置，
 在 Actions 的 `gluttonous-windows-x64` 下載。
+
+## 上架 Microsoft Store
+
+見 [msix/README.md](msix/README.md)。

@@ -12,3 +12,6 @@ rfd = "0.18"
 roxmltree = "0.21"
 trash = "5.4"
 zip = { version = "9.10", default-features = false, features = ["deflate"] }
+
+[build-dependencies]
+winresource = { version = "0.1", default-features = false }
